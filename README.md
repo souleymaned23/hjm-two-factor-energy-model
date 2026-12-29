@@ -4,7 +4,7 @@
 
 This project studies a two-factor Heath-Jarrow-Morton (HJM) model applied to energy markets.
 
-The objective is to model the dynamics of spot and forward prices, analyze the shape of the forward curve, reproduce the Samuelson effect and calibrate the model on market data.
+The objective is to model the dynamics of spot and forward prices, analyze the shape of the forward curve, reproduce the Samuelson effect and calibrate the model on synthetic market data (model prices with added noise).
 
 The notebook focuses on the financial interpretation of the model and the calibration procedure rather than implementation details.
 
@@ -135,7 +135,7 @@ This separation improves both stability and interpretability.
 
 The calibrated model successfully reproduces:
 
-- the observed futures curve,
+- the synthetic futures curve,
 - the term structure of volatility,
 - the Samuelson effect,
 - realistic forward curve deformations.
